@@ -20,5 +20,12 @@ This project uses Machine Learning to classify emails as Spam or Not Spam.
 ## 📁 Dataset
 SMS Spam Collection Dataset
 
+
 ## 🙌 Author
 Abhishek Garg
+
+
+# 📧 Spam Email Classifier
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]
+(https://colab.research.google.com/github/ByteBuilder9/spam-email-classifier/blob/main/spam_email_classifier.ipynb)
